@@ -23,7 +23,11 @@ flowchart LR
 3. To rebuild the demo, paste the prompt below into Noca.
 4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=microsoft-excel-demo).
 
-## The exact prompt
+## Build with the real integration
+
+[Copy the Microsoft Excel workflow prompt](demo/integration-prompt.md) to process an uploaded workbook and download the updated `.xlsx` file.
+
+## The exact prompt for the sample app
 
 ```text
 Create a public page that shows a Microsoft Excel row list. Prefill three fictional rows for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live Microsoft Excel account. No login.
