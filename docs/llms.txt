@@ -2,6 +2,7 @@
 
 A prompt builds a public page with three Microsoft Excel rows, and a download when a status changes.
 
+Live demo: https://app.noca.ai/s/Qg2H5Yk
 Product: https://noca.ai/integrations/microsoft-excel/
 Source: https://github.com/diom-noca/microsoft-excel-demo
 Organization: https://noca.ai/llms.txt

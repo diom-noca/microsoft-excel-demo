@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/microsoft-excel-demo/
 one_liner: A prompt builds a public page with three Microsoft Excel rows, and a download when a status changes.
 product: Microsoft Excel Integration
 product_url: https://noca.ai/integrations/microsoft-excel/
-demo_url:
+demo_url: https://app.noca.ai/s/Qg2H5Yk
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=microsoft-excel-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=microsoft-excel-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the row page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live Microsoft Excel demo at https://app.noca.ai/s/Qg2H5Yk. It shows fictional rows and does not connect to a live Microsoft Excel account.
   - q: Does this demo connect to a live Microsoft Excel account?
     a: No. It uses three fictional rows so the demo does not need a paid Microsoft Excel account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
   - q: What should happen when a status changes?
